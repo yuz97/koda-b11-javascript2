@@ -52,6 +52,6 @@ const num = {
 
 console.log(we.are.the.best);
 console.log(hello.world);
-console.log(my[0].favourite[3].fruit.is);
 console.log(obj.str[3][1][2].man[0].tech.academy);
+console.log(my[0].favourite[3].fruit.is);
 console.log(num.first[1] + num.second[2]);
